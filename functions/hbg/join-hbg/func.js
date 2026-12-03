@@ -40,7 +40,7 @@ export async function joinHbg (body) {
 
     if (!statum) throw Error(`Verification failed. ${errout}`);
 
-    if (body?.enroll === "true") {
+    /*if (body?.enroll === "true") {
       try {
         const mailerlite = axios.create({
           baseURL: "https://connect.mailerlite.com/api",
@@ -73,7 +73,7 @@ export async function joinHbg (body) {
       catch (err) {
         errout += `\n${err.message}`;
       }
-    }
+    }*/
 
     // Send to Resend API
     await axios.post('https://api.resend.com/emails', emailPayload, {
